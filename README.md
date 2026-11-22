@@ -1,4 +1,4 @@
-The dataset that was cleaned, modified, and will be used for Model Training is "init_cleaned_data.csv"\
+The dataset that was cleaned, modified, and will be used for Model Training is "init_cleaned_data.csv"
 
 
 
@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 
 df = pd.read_csv('init_cleaned_data.csv')
 
-X = df.drop(columns=["url","class_label"])
+X = df.drop(columns=["url","class_label"])\
 y = df["class_label"]
 
 X_train, X_val, y_train, y_val = train_test_split(X, y, stratify=y, random_state=67, test_size=0.3)\
